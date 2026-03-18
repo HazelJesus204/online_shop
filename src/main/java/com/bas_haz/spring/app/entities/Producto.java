@@ -17,9 +17,8 @@ public class Producto {
     private Long id;//private es para el alcance de los datos
     @Column(name = "nombre")
     private String nombre;
-    @Column(name = "Precio")
+    @Column(name = "precio")
     private BigDecimal precio;
     @Column(name = "stock")
     private Integer stock;
-
 }

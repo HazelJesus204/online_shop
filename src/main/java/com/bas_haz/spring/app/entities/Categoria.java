@@ -1,5 +1,4 @@
 package com.bas_haz.spring.app.entities;
-
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -16,5 +15,4 @@ public class Categoria {
     private Long id;
     @Column(name = "nombre")
     private String nombre;
-    
 }
